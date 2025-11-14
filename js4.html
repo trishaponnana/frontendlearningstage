@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+        <head>
+                <meta charset="utf-8">
+                <title>arthmetic</title>
+        </head>
+            <body>
+                <script>
+                    var num1=parseInt(prompt("enter the number1"))
+                    var num2=parseInt(prompt("enter the number2"))
+                    var choise=parseInt(prompt("enter the choice 1.add, 2.sub, 3.mul, 4.div"))
+                    switch(choise){
+                        case 1: var add=num1+num2
+                                document.writeln("add"+add+"<br>")
+                                break
+                        case 2: var sub=num1-num2
+                                document.writeln("sub"+sub+"<br>")        
+                        case 3: var mul=num1*num2
+                                document.writeln("mul"+mul+"<br>")
+                                break
+                        case 4: var div=num1/num2
+                                document.writeln("div"+add+"<br>")
+                                break
+                        default:
+                                document.writeln("invalid choice")
+                    }
+                        
+                </script>
+            </body>
+</html>
